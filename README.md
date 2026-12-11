@@ -33,9 +33,8 @@ No server, no login, no database. Uses only 1 HTML file + localStorage.
 
 ## Live Demo
 
-**GitHub Pages:** https://YOUR-USERNAME.github.io/puroklink/
+**GitHub Pages:** https://reynaldozarcilla123-code.github.io/Puroklink/
 
-Replace `YOUR-USERNAME` with your GitHub username.
 
 ## Tech Used
 
