@@ -42,7 +42,3 @@ No server, no login, no database. Uses only 1 HTML file + localStorage.
 - CSS (embedded)
 - JavaScript + localStorage
 - GitHub Pages
-
-## Privacy Note
-
-This demo uses **no real personal data** (RA 10173). All names, stores, and announcements are made-up sample data for demonstration only.
